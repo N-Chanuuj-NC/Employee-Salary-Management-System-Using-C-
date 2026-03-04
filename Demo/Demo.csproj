@@ -1,0 +1,274 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B4677FC0-FD31-4D08-BCCF-1B5E46AA5909}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Demo</RootNamespace>
+    <AssemblyName>Demo</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="commonForm.cs" />
+    <Compile Include="employeeAbsent.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="employeeAbsent.Designer.cs">
+      <DependentUpon>employeeAbsent.cs</DependentUpon>
+    </Compile>
+    <Compile Include="employeeAllowance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="employeeAllowance.Designer.cs">
+      <DependentUpon>employeeAllowance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="employeeAttendance.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="employeeAttendance.Designer.cs">
+      <DependentUpon>employeeAttendance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="employeeFrom.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="employeeFrom.Designer.cs">
+      <DependentUpon>employeeFrom.cs</DependentUpon>
+    </Compile>
+    <Compile Include="employeeGender.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="employeeGender.Designer.cs">
+      <DependentUpon>employeeGender.cs</DependentUpon>
+    </Compile>
+    <Compile Include="employeeLeave.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="employeeLeave.Designer.cs">
+      <DependentUpon>employeeLeave.cs</DependentUpon>
+    </Compile>
+    <Compile Include="employeeMobile.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="employeeMobile.Designer.cs">
+      <DependentUpon>employeeMobile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="employeeOverTime.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="employeeOverTime.Designer.cs">
+      <DependentUpon>employeeOverTime.cs</DependentUpon>
+    </Compile>
+    <Compile Include="employee_Type.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="employee_Type.Designer.cs">
+      <DependentUpon>employee_Type.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forign.cs" />
+    <Compile Include="governmentTax.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="governmentTax.Designer.cs">
+      <DependentUpon>governmentTax.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Grinfindo dashboard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Grinfindo dashboard.Designer.cs">
+      <DependentUpon>Grinfindo dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="holiday.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="holiday.Designer.cs">
+      <DependentUpon>holiday.cs</DependentUpon>
+    </Compile>
+    <Compile Include="homePageForPayRollSystem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="homePageForPayRollSystem.Designer.cs">
+      <DependentUpon>homePageForPayRollSystem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="introForPayRollSystem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="introForPayRollSystem.Designer.cs">
+      <DependentUpon>introForPayRollSystem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="leaveType.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="leaveType.Designer.cs">
+      <DependentUpon>leaveType.cs</DependentUpon>
+    </Compile>
+    <Compile Include="loginPageForPayRollSystem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="loginPageForPayRollSystem.Designer.cs">
+      <DependentUpon>loginPageForPayRollSystem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="salary.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="salary.Designer.cs">
+      <DependentUpon>salary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="sqlCommon.cs" />
+    <Compile Include="systemAdmin.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="systemAdmin.Designer.cs">
+      <DependentUpon>systemAdmin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="systemSetting.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="systemSetting.Designer.cs">
+      <DependentUpon>systemSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="takenAbsent.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="takenAbsent.Designer.cs">
+      <DependentUpon>takenAbsent.cs</DependentUpon>
+    </Compile>
+    <Compile Include="takenLeave.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="takenLeave.Designer.cs">
+      <DependentUpon>takenLeave.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="employeeAbsent.resx">
+      <DependentUpon>employeeAbsent.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="employeeAllowance.resx">
+      <DependentUpon>employeeAllowance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="employeeAttendance.resx">
+      <DependentUpon>employeeAttendance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="employeeFrom.resx">
+      <DependentUpon>employeeFrom.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="employeeGender.resx">
+      <DependentUpon>employeeGender.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="employeeLeave.resx">
+      <DependentUpon>employeeLeave.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="employeeMobile.resx">
+      <DependentUpon>employeeMobile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="employeeOverTime.resx">
+      <DependentUpon>employeeOverTime.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="employee_Type.resx">
+      <DependentUpon>employee_Type.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="governmentTax.resx">
+      <DependentUpon>governmentTax.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Grinfindo dashboard.resx">
+      <DependentUpon>Grinfindo dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="holiday.resx">
+      <DependentUpon>holiday.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="homePageForPayRollSystem.resx">
+      <DependentUpon>homePageForPayRollSystem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="introForPayRollSystem.resx">
+      <DependentUpon>introForPayRollSystem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="leaveType.resx">
+      <DependentUpon>leaveType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="loginPageForPayRollSystem.resx">
+      <DependentUpon>loginPageForPayRollSystem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="salary.resx">
+      <DependentUpon>salary.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="systemAdmin.resx">
+      <DependentUpon>systemAdmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="systemSetting.resx">
+      <DependentUpon>systemSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="takenAbsent.resx">
+      <DependentUpon>takenAbsent.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="takenLeave.resx">
+      <DependentUpon>takenLeave.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
